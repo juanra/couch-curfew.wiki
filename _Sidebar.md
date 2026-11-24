@@ -8,3 +8,5 @@
 6. [Troubleshooting](Troubleshooting)
 
 [Latest release](https://github.com/juanra/couch-curfew/releases/latest)
+
+[Sponsor](https://github.com/sponsors/juanra)

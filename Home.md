@@ -23,3 +23,8 @@ it works inside and how to build it.
 - In kids mode the TV's **Settings** and the **Play Store** are locked, so the limits can't be switched off.
 
 The screenshots come from an emulator with sample data, for version 0.5.0.
+
+## Support
+
+Couch Curfew is free and open source. If it helps at home, you can
+[sponsor its development](https://github.com/sponsors/juanra).
