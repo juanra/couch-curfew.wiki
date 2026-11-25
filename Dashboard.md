@@ -9,7 +9,8 @@ Move with the remote between **Today**, **7 days**, **30 days**, **90 days** and
 
 - **TV time**: how long the TV was in use today.
 - **Kids mode today**: the time in kids mode against the daily guideline, if you chose an age.
-- **Morning**: what was used of the morning total, on days that have one. See [Mornings](Mornings).
+- **A line per total**: what was used of the running [time frame's](Time-frames) total and of the
+  [daily total](Limits#the-daily-total), when they are on.
 - **Busiest hours**: a bar per hour of the day.
 - **By app**: where the time went.
 
@@ -33,7 +34,7 @@ On **90 days** and **1 year** each bar is the daily average of a week or a month
 
 ## The daily guideline
 
-In the settings, **Youngest child's age** sets the number the days are compared with:
+In the settings, **Daily guideline** sets the number the days are compared with:
 
 | Youngest child | Guideline |
 |---|---|
@@ -43,7 +44,7 @@ In the settings, **Youngest child's age** sets the number the days are compared 
 
 The figures come from the Canadian 24-Hour Movement Guidelines. **Don't show a guideline** turns the colors off.
 
-The guideline is only a reference. Nothing is blocked when a day goes over it; the [app limits](App-limits) do the
+The guideline is only a reference. Nothing is blocked when a day goes over it; the [limits](Limits) do the
 blocking. Only kids mode time is compared, since that is how the TV knows the kids were watching.
 
 ## The tip

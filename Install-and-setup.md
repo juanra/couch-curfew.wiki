@@ -30,22 +30,25 @@ From then on, the gear asks for that PIN. After five wrong tries it makes you wa
 ## 3. Run Setup
 
 The first row of the settings says **Setup needed**. Press OK on it. The TV shows a dialog asking to allow USB
-debugging for Couch Curfew: check **Always allow** and accept. The row moves to the bottom of the list as
-**Setup: ready**; press it again whenever you need to repeat the setup.
+debugging for Couch Curfew: check **Always allow** and accept. The row goes away; to repeat the setup later, open
+**Parent and setup**.
 
 Setup is what lets the app pause other apps and see which app is in front. Until it is done nothing is recorded and no
 limit works. On TCL and other TVs that kill background apps, it also lets Couch Curfew start by itself after a reboot.
 
 ## 4. Choose the rules
 
-All of this lives on one screen:
+The settings open on a short list, and each row leads to its own screen:
 
-![The settings: kids mode, schedule, daily guideline, mornings and the apps](images/settings.png)
+![The settings: kids mode, more time, schedule, limits, always allowed, daily guideline, parent and setup](images/settings.png)
 
 - **Kids mode** and **Schedule**: see [Kids mode and the schedule](Kids-mode-and-the-schedule).
+- **More time today**: only while kids mode is on. See [Limits](Limits#more-time-today).
+- **Limits**: the daily total, the time frames and the limits per app. See [Limits](Limits).
+- **Always allowed**: the apps that never count. See [Limits](Limits#always-allowed).
 - **Daily guideline**: pick the youngest child's age to color the dashboard. See [The dashboard](Dashboard).
-- **Mornings**: optional. See [Mornings](Mornings).
-- **Apps on this TV**: a limit for each app. See [App limits](App-limits).
-- **Change PIN** and **Setup** are at the bottom of the list.
+- **Parent and setup**: **Change PIN** and **Setup**.
 
-A quick start that works for most homes: give YouTube and the streaming apps a limit, then turn **Kids mode** on.
+The Back button goes up one screen, and from the first one to the dashboard.
+
+A quick start that works for most homes: open **Limits**, set a **Daily total**, then turn **Kids mode** on.

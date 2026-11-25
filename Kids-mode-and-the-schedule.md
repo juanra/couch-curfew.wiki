@@ -2,7 +2,7 @@ Kids mode is the switch that says "the kids are watching now".
 
 | | Kids mode on | Kids mode off |
 |---|---|---|
-| App limits | Count down | Don't count |
+| The daily total, time frames and app limits | Count down | Don't count |
 | Apps marked **Not allowed** | Blocked | Open |
 | The TV's Settings and the Play Store | Locked: opening them sends the TV home | Open |
 | The dashboard | Records everything | Records everything |
@@ -19,7 +19,7 @@ Turning it off when the kids go to bed gives the grown-ups a TV without timers.
 
 ## A schedule, so nobody has to remember
 
-Under **Schedule**, pick **+ Add a time window** and answer three questions: which days, when kids mode starts and
+Open **Schedule**, pick **+ Add a time window** and answer three questions: which days, when kids mode starts and
 when it ends.
 
 ![Choosing the days of a window](images/schedule-days.png)
@@ -43,3 +43,6 @@ Example: the window ends at 20:00 but tonight the kids go to bed at 19:00. Turn 
 14:00 it turns on by itself as usual.
 
 With no windows at all, the switch stays where you leave it.
+
+The schedule only decides when kids mode is on. How much time there is inside it is set in [Limits](Limits); a
+[time frame](Time-frames) is the part of that time that has its own count.

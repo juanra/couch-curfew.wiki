@@ -12,7 +12,7 @@ again.
 
 ## To change the PIN
 
-Settings → **Change PIN**, near the bottom of the list. It asks for the new PIN twice.
+Settings → **Parent and setup** → **Change PIN**. It asks for the new PIN twice.
 
 ## An app stays paused after uninstalling Couch Curfew
 
@@ -40,7 +40,8 @@ Check, in this order:
 
 1. **Kids mode** was on at that time (the dashboard shows On or Off next to the name).
 2. The app has a limit for that day of the week (weekends can be different).
-3. It was a school morning with a [morning total](Mornings): then the time went against that total.
+3. That kind of limit is on: **App limits** and **Time frames** each have a switch in [Limits](Limits).
+4. A [time frame](Time-frames) only counts on its days and between its hours.
 
 ## What Couch Curfew can't block
 
